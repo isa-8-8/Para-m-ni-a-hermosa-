@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para Yoss ❤️</title>
+
+<style>
+body { 
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+
+    background-image: url("https://i.postimg.cc/Vk1Cyn7N/8b7b774379cc2c084f06feaec01550b3.jpg");
+    background-size: cover;       /* que cubra toda la pantalla */
+    background-position: center;  /* centrada */
+    background-repeat: no-repeat; /* que no se repita */
+}
+
+/* BURBUJAS */
+.burbuja {
+    background: white;
+    color: #d81b60;
+    font-weight: bold;
+    padding: 15px 40px;
+    border-radius: 50px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    z-index: 10;
+    text-align: center;
+    border: none;
+}
+
+#tit { font-size: 28px; margin-bottom: 40px; }
+
+/* CONTENEDOR GENERAL */
+.contenedor {
+    position: relative;
+}
+
+/* FONDO DETRÁS DEL SOBRE */
+.fondo-sobre {
+    position: absolute;
+    width: 380px;
+    height: 260px;
+    background-image: url
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    z-index: 0;
+}
+
+/* SOBRE */
+.sobre-wrapper {
+    position: relative;
+    width: 350px;
+    height: 230px;
+    cursor: pointer;
+    z-index: 5;
+}
+
+.sobre-trasero {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #e66b8a;
+    border-radius: 8px;
+    z-index: 1;
+}
+
+.sobre-frente {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #f0829e;
+    clip-path: polygon(0 0, 0% 100%, 100% 100%, 100% 0, 50% 50%);
+    z-index: 3;
+    border-radius: 8px;
+}
+
+.solapa {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-left: 175px solid transparent;
+    border-right: 175px solid transparent;
+    border-top: 130px solid #d45273;
+    z-index: 4;
+    transform-origin: top;
+    transition: transform 0.6s ease;
+}
+
+/* CARTA */
+.carta {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    width: 320px;
+    height: 200px;
+    background: white;
+    padding: 30px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    z-index: 2;
+    transition: all 0.8s ease-in-out;
+    opacity: 0;
+    overflow-y: auto;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.carta h2 { color: #d81b60; font-size: 18px; margin-bottom: 15px; }
+.carta p { color: #444; font-size: 14.5px; line-height: 1.6; margin: 10px 0; }
+
+/* EFECTO ABRIR */
+.abierto .solapa {
+    transform: rotateX(180deg);
+    z-index: 0;
+}
+
+.abierto .carta {
+    transform: translateY(-200px);
+    height: 700px;
+    opacity: 1;
+    z-index: 100;
+    width: 400px;
+    left: -25px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+}
+
+.ocultar {
+    opacity: 0;
+    transform: scale(0);
+    pointer-events: none;
+}
+
+#ins {
+    font-size: 22px;
+    margin-top: 40px;
+    animation: latido 1.5s infinite;
+    cursor: pointer;
+}
+
+@keyframes latido {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+}
+</style>
+</head>
+
+<body>
+
+<div id="tit" class="burbuja">¡mi niña hermosa ❤️</div>
+
+<div class="contenedor">
+
+    <div class="fondo-sobre"></div>
+
+    <div class="sobre-wrapper" onclick="abrir(this)">
+        <div class="solapa"></div>
+        <div class="sobre-frente"></div>
+        <div class="sobre-trasero"></div>
+
+        <div class="carta">
+            <h2>Para la niña de mis ojos ❤️</h2>
+
+<p>Holaaaaa mi niña hermosa,</p>
+            <p>No sé a qué hora puedas leer esto, pero quiero que sepas que eres mi niña hermosa, la que se robó mi corazón y con quien quiero pasar el resto de mis días.</p>
+
+            <p>Santi me contó lo que pasó y lo que te dijo el doctor 🥺. De verdad me duele saber que te sientes mal y no poder estar ahí para cuidarte, pero quiero que sepas que estoy muy orgulloso de la mujer que eres y de cada cualidad que te hace única en este mundo, mi niña hermosa ♥️.</p>
+
+            <p>Quiero que sepas que, aunque no pueda estar ahí contigo, siempre voy a estar apoyándote y queriéndote en todo momento. En verdad le agradezco mucho a Dios por haberte encontrado y deseo de corazón que puedas recuperarte pronto 🥺.</p>
+
+            <p>Hoy no puedo estar físicamente contigo y eso me duele mucho, no poder estar a tu lado en este momento, pero eso no cambia lo importante: que pienso en ti todo el tiempo, que te quiero de una forma profunda y enorme, que te extraño muchísimo y que me haces mucha falta.</p>
+            <p>Es verdad cuando dicen que a la distancia se aprende a valorar cada momento, cada palabra y cada detalle. Puedo decirte con seguridad que cada risa, cada momento en el que jugamos, cada plática y cada instante a tu lado es especial y único.</p>
+            <p>Aunque no esté ahorita ahí contigo, créeme que en todo momento voy a estar para ti: acompañándote, creciendo contigo, madurando juntos, mejorando y aprendiendo cada día más de ti, y sobre todo, anhelando el siguiente momento en que podamos estar juntos.</p>
+            <p>Gracias por compartir conmigo tu esencia, tu luz y tu amor♥️🥺.</p>
+
+            <p style="color:#d81b60; font-weight:bold; font-size:18px; margin-top:20px;">
+                Te quiero más allá de las palabras, en ese lugar donde solo el alma sabe hablar♥️.
+            </p>
+
+            <p style="text-align:right; font-weight:bold; color:#d81b60; margin-top:20px;">
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<div id="ins" class="burbuja">Toca el sobre para abrir ❤️</div>
+
+<script>
+function abrir(e) {
+    e.classList.toggle('abierto');
+
+    document.getElementById('tit').classList.toggle('ocultar');
+    document.getElementById('ins').classList.toggle('ocultar');
+}
+</script>
+
+</body>
+</html>
